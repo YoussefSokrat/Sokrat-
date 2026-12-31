@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>بوكيه خاصة بمهرتى</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="stage">
+    <section class="scene" id="scene" aria-label="بوكيه ورد يتكوّن">
+      <canvas id="bouquet"></canvas>
+    </section>
+
+    <section class="editor" aria-label="محرر الكود">
+      <div class="chrome">
+        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="url">wardona.com</span>
+      </div>
+      <pre id="code" class="code" dir="ltr"></pre>
+    </section>
+
+    <section class="letter" id="letter" hidden>
+      <div class="paper">
+        <h1 class="to">إلى مهرتى</h1>
+        <div class="poem" id="poem"></div>
+        <p class="whisper" id="whisper"></p>
+        <p class="from">من سقراط ✦</p>
+      </div>
+    </section>
+
+    <div class="controls">
+      <button id="skip" type="button">تخطي</button>
+      <button id="replay" type="button" hidden>إعادة التشغيل</button>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
